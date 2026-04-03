@@ -1,0 +1,58 @@
+{
+  "restaurante": [
+    {
+      "id": "res01",
+      "nombre": "Hamburguesa Doble Queso",
+      "descripcion": "Deliciosa hamburguesa con doble carne y doble cheddar.",
+      "precio": 12.50,
+      "categoria": "Comida",
+      "imagen": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+    },
+    {
+      "id": "res02",
+      "nombre": "Pizza Pepperoni",
+      "descripcion": "Pizza artesanal con abundante pepperoni y mozzarella.",
+      "precio": 15.00,
+      "categoria": "Comida",
+      "imagen": "https://images.unsplash.com/photo-1628840042765-356cda07504e"
+    }
+  ],
+  "tienda_celulares": [
+    {
+      "id": "cel01",
+      "nombre": "iPhone 15 Pro",
+      "descripcion": "Titanio, Chip A17 Pro, Cámara de 48MP.",
+      "precio": 999,
+      "categoria": "Apple",
+      "imagen": "https://images.unsplash.com/photo-1696446701796-da61225697cc"
+    },
+    {
+      "id": "cel02",
+      "nombre": "Samsung Galaxy S24 Ultra",
+      "descripcion": "IA integrada, Pantalla 6.8', 200MP.",
+      "precio": 1199,
+      "categoria": "Samsung",
+      "imagen": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf"
+    }
+  ],
+  "zapatillas": [
+    {
+      "id": "zap01",
+      "nombre": "Air Jordan 1 Retro",
+      "descripcion": "Un clásico del baloncesto, estilo y confort.",
+      "precio": 180,
+      "categoria": "Jordan",
+      "imagen": "https://images.unsplash.com/photo-1552346154-21d32810aba3"
+    }
+  ],
+  "general": [
+    {
+      "id": "prod01",
+      "nombre": "Producto Genérico 1",
+      "descripcion": "Descripción del producto genérico.",
+      "precio": 10.00,
+      "categoria": "Varios",
+      "imagen": ""
+    }
+  ]
+}

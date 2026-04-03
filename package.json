@@ -1,0 +1,17 @@
+{
+  "name": "bot-de-ventas",
+  "version": "1.0.0",
+  "description": "Bot profesional de ventas para WhatsApp",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@itsukichan/baileys": "^7.3.0",
+    "pino": "^9.1.0",
+    "qrcode-terminal": "^0.12.0",
+    "@hapi/boom": "^10.0.1"
+  },
+  "type": "commonjs"
+}
